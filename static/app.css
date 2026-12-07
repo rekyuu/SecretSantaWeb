@@ -1,0 +1,59 @@
+@font-face {
+    font-family: "Caveat Brush";
+    src: url("font/CaveatBrush-Regular.ttf");
+}
+
+@font-face {
+    font-family: "DejaVu Sans";
+    src: url("font/DejaVuSans.ttf");
+}
+
+@font-face {
+    font-family: "DejaVu Sans ExtraLight";
+    src: url("font/DejaVuSans-ExtraLight.ttf");
+}
+
+@media only screen and (max-width: 600px) {
+
+}
+
+@media only screen and (min-width: 600px) {
+
+}
+
+html, body {
+    background: #00111B;
+    font-family: "DejaVu Sans", Arial, sans-serif;
+    max-width: 640px;
+    margin: 0 auto;
+}
+
+body {
+    color: #ffffff;
+    padding: 32px 8px;
+}
+
+a, a:visited {
+    color: #4587C1;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+h1, h2 {
+    font-family: "Caveat Brush", Arial, sans-serif;
+}
+
+h1 {
+    font-size: 72px;
+}
+
+h2 {
+    font-size: 36px;
+}
+
+img {
+    max-width: 100%;
+}

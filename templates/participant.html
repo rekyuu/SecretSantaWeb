@@ -1,0 +1,20 @@
+{% extends 'base.html' %}
+
+{% block title %}{{ pool["name"] }} - {{ participant["name"] }}{% endblock %}
+{% block description %}{{ pool["name"] }} - {{ participant["name"] }}{% endblock %}
+
+{% block body %}
+
+    <h2>Hello, {{ participant["name"] }}!</h2>
+
+    {% if matched_participant %}
+        <p>Your match for {{ pool["name"] }} is...</p>
+
+        <h1>{{ matched_participant["name"] }}</h1>
+
+        {{ matched_participant_details }}
+    {% else %}
+        <p>Matches have not been generated yet for {{ pool["name"] }}. Check back later!</p>
+    {% endif %}
+
+{% endblock %}
