@@ -1,6 +1,6 @@
 CREATE TABLE IF NOT EXISTS pools (
     id TEXT PRIMARY KEY DEFAULT (lower(hex(randomblob(16)))),
-    name TEXT NOT NULL
+    name TEXT NOT NULL UNIQUE
 );
 
 CREATE TABLE IF NOT EXISTS participants (
