@@ -40,7 +40,7 @@ jobs:
           tags: ${{ steps.meta.outputs.tags }}
           labels: ${{ steps.meta.outputs.labels }}
           build-args:
-            APP_VERSION=${{ inputs.build_version }}
+            APP_VERSION=${{ github.ref_name }}
           push: true
           cache-from: type=gha
           cache-to: type=gha,mode=max
