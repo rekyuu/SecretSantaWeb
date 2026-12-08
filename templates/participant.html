@@ -10,7 +10,7 @@
     {% if matched_participant %}
         <p>Your match for {{ pool["name"] }} is...</p>
 
-        <h1>{{ matched_participant["name"] }}</h1>
+        <h1 class="match">{{ matched_participant["name"] }}</h1>
 
         {{ matched_participant_details }}
     {% else %}

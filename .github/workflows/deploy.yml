@@ -39,6 +39,8 @@ jobs:
         with:
           tags: ${{ steps.meta.outputs.tags }}
           labels: ${{ steps.meta.outputs.labels }}
+          build-args:
+            APP_VERSION=${{ inputs.build_version }}
           push: true
           cache-from: type=gha
           cache-to: type=gha,mode=max

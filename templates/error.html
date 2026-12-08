@@ -1,0 +1,12 @@
+{% extends 'base.html' %}
+
+{% block title %}{{ error_code }} {{ error_name }}{% endblock %}
+{% block description %}{{ error_code }} {{ error_name }}{% endblock %}
+
+{% block body %}
+
+    <h1>{{ error_code }} {{ error_name }}</h1>
+
+    <p>{{ error_description }}</p>
+
+{% endblock %}
